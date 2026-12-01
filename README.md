@@ -8,12 +8,12 @@ A browser-based tool that helps an operations manager generate, validate and adj
 
 ## Screenshots
 
-Add screenshots to a `screenshots/` folder in the repo and uncomment the lines below.
+<img width="1883" height="801" alt="Screenshot 2026-12-01 132606" src="https://github.com/user-attachments/assets/9a62767e-ac25-494b-a224-68c430ef5020" />
+<img width="1892" height="797" alt="Screenshot 2026-12-01 132616" src="https://github.com/user-attachments/assets/9d27de55-8cc4-4bb3-9799-e4e67a82b653" />
+<img width="1892" height="797" alt="Screenshot 2026-12-01 132616" src="https://github.com/user-attachments/assets/a32fb30d-0098-4e2d-915c-6c0dbb31de60" />
+<img width="1887" height="811" alt="Screenshot 2026-12-01 132545" src="https://github.com/user-attachments/assets/7a6ae9fa-35f8-4f9a-958a-a27d2a88880d" />
+<img width="1887" height="817" alt="Screenshot 2026-12-01 132626" src="https://github.com/user-attachments/assets/8e46893f-211e-45d3-ba6e-60c1d59448c2" />
 
-<!--
-![Company roster](screenshots/company-roster.png)
-![Coverage gap with suggested backups](screenshots/coverage-gap.png)
--->
 
 
 ## What it does
